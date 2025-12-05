@@ -452,23 +452,6 @@ npm start
 
 ## 👨‍💼 Autor e Contribuições
 
-**Desenvolvedor:** Vitor Santos  
-**Repositório:** [github.com/gabrielkras1/ia](https://github.com/gabrielkras1/ia)  
-**Licença:** Privada (Infly)
+**Desenvolvedor:** Vitor Santos, Gabriel Kras, João Vitor Batu
 
-Para contribuir ou reportar bugs, entre em contato com o time de desenvolvimento.
-
----
-
-## 📞 Suporte
-
-- **Issues:** Abra uma issue no GitHub
-- **Email:** Contate o desenvolvedor
-- **Documentação:** Consulte `/src` e componentes individuais
-
----
-
-**Versão atual:** 0.1.0  
-**Última atualização:** Dezembro 2025  
-**Status:** Em desenvolvimento ativo
 
