@@ -453,8 +453,6 @@ npm start
 ## 👨‍💼 Autor e Contribuições
 
 **Desenvolvedor:** Vitor Hugo Kokkonen, Gabriel Kras, João Vitor Batu 
-**Repositório:** [github.com/gabrielkras1/ia](https://github.com/gabrielkras1/ia)  
-**Licença:** Privada (Infly)
 
-Para contribuir ou reportar bugs, entre em contato com o time de desenvolvimento.
+
 
